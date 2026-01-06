@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1e293b, #0f172a);
+}
+
+.calculator {
+  background: #273549;
+  /* Slightly lighter shade for the calc body */
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+  width: 350px;
+}
+
+#display {
+  width: 100%;
+  height: 80px;
+  background: transparent;
+  color: #fff;
+  text-align: right;
+  font-size: 3rem;
+  border: none;
+  outline: none;
+  margin-bottom: 20px;
+  padding: 10px;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.1);
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+button {
+  padding: 15px;
+  font-size: 1.25rem;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  background: #334155;
+  color: #e2e8f0;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: all 0.2s ease;
+  font-weight: 600;
+}
+
+button:active {
+  transform: scale(0.95);
+  box-shadow: none;
+}
+
+.btn-action {
+  background: #ef4444;
+  
+  color: white;
+}
+
+.btn-action:hover {
+  background: #dc2626;
+}
+
+
+.btn-operator {
+  background: #38bdf8;
+  
+  color: #0f172a;
+  font-weight: 700;
+}
+
+.btn-operator:hover {
+  background: #0ea5e9;
+}
+
+.btn-num:hover {
+  background: #475569;
+}
+
+
+.btn-equal {
+  grid-row: span 2;
+  background: #22c55e;
+  
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  
+}
+
+.btn-equal:hover {
+  background: #16a34a;
+}
+
+.zero {
+  grid-column: span 2;
+  width: 100%;
+}
